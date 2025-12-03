@@ -1,0 +1,108 @@
+/* ======= AUTH STYLING (Professional Modern Look) ======= */
+
+/* Full screen layout */
+body {
+  background-color: #e5e7eb; /* soft neutral gray */
+  color: #1f2937; /* dark text for readability */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+}
+
+/* Card container */
+.auth-container {
+  background-color: #ffffff; /* clean white card */
+  padding: 45px 40px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* subtle shadow */
+  width: 100%;
+  max-width: 450px; /* slightly bigger */
+  min-height: 500px; /* taller for forms */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.auth-container:hover {
+  transform: translateY(-3px); /* subtle lift effect */
+}
+
+/* Heading */
+.auth-container h3 {
+  color: #4f46e5; /* professional purple */
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Input fields */
+.form-control {
+  background-color: #f3f4f6; /* light gray input */
+  border: 1px solid #d1d5db; /* subtle border */
+  color: #111827; /* dark text */
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #9ca3af; /* soft placeholder */
+}
+
+.form-control:focus {
+  border-color: #4f46e5; /* accent on focus */
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2); /* soft glow */
+  outline: none;
+}
+
+/* Auth button */
+.auth-btn {
+  background-color: #4f46e5; /* professional purple */
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.auth-btn:hover {
+  background-color: #4338ca; /* slightly darker on hover */
+  transform: translateY(-2px);
+}
+
+/* Auth text and link */
+.auth-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 15px;
+  color: #6b7280; /* soft gray */
+}
+
+.auth-link {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .auth-container {
+    padding: 30px 20px;
+    max-width: 90%;
+    min-height: auto;
+  }
+}
